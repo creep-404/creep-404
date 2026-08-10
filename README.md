@@ -10,6 +10,7 @@
 ### 👨‍💻 About Me
 
 - 🎓 Currently learning **Python** and exploring its libraries, along with **AI/ML**
+- 🐧 Currently exploring different **Linux distros**
 - 🌱 Comfortable with **C**, **C++**, **DBMS basics**, **Tally**, and **Microsoft Office**
 - 🧠 Strong on real-life skills: **Leadership**, **Problem Solving**, and **Teamwork**
 - 📫 Reach out via my GitHub profile
@@ -52,17 +53,6 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=creep-404&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
----
-
-### 🚀 Featured Projects
-
-> Add your projects here as you build them — for example:
-
-```
-### 🔹 [Project Name](repo-link)
-Short one-line description of what it does and what you used to build it.
-```
 
 ---
 
